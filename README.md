@@ -1,5 +1,7 @@
 # llmtee
 
+[![Spark](https://spark.entire.vc/badges/garritfra-llmtee/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/tools/garritfra-llmtee?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 **See what your LLM calls cost.** llmtee is a self-hosted proxy for the OpenAI and Anthropic APIs and for OpenAI-compatible providers such as OpenRouter, Ollama, vLLM and Groq. You point your client's base URL at it, and it logs every request with tokens, cost, latency and time to first token.
 
 Like the Unix `tee`, it passes each response through to your client unchanged and keeps a copy.
